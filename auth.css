@@ -1,0 +1,26 @@
+.authheader {
+  flex-direction: row;
+  justify-content: flex-end;
+}
+
+.authnav {
+  margin: 0 25px 0 0;
+}
+
+.authbox {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-content: center;
+  flex-wrap: wrap;
+}
+
+footer {
+  position: fixed;
+  bottom: 0;
+}
+
+.submit-btn {
+  display: block;
+  margin: 10px 0 0 0;
+}

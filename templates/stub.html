@@ -11,12 +11,16 @@
   </head>
   <body>
 
+    {% block mainheader%}
     {% include 'sections/header.html' %}
+    {% endblock %}
 
     {% block content %}
     <main>
     {% endblock %}
+    {% block news %}
     {% include 'sections/news.html' %}
+    {% endblock %}
     </main>
 
     {% include 'sections/footer.html' %}
