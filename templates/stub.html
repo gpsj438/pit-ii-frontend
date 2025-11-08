@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+   <meta charset="utf-8" />
+   <meta name="viewport" content="width=device-width,initial-scale=1" />
+   <link rel="stylesheet" href="/static/main.css">
+   <link rel="icon" href="/static/assets/favicon.svg" type="image/svg+xml">
+   {% block extraheader %}
+   {% endblock %}
+   <title> {% block title %} Você não apagou o template... {% endblock %}</title>
+  </head>
+  <body>
+
+    {% include 'sections/header.html' %}
+
+    {% block content %}
+    <main>
+    {% endblock %}
+    {% include 'sections/news.html' %}
+    </main>
+
+    {% include 'sections/footer.html' %}
+  </body>
+</html>

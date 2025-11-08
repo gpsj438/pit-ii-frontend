@@ -1,0 +1,36 @@
+<header>
+
+  <div class="logo">
+    <img id="logo-svg" src="/static/assets/logo.svg" alt="logo monerica">
+    <div>
+     Monerica Coffee 
+    <div class="motto"> Privacidade e código livre </div>
+    </div>
+  </div>
+
+  <nav class="top">
+    <div class="nav-left" role="navigation">
+      <ul>
+      <li class="left-li">
+          <a href="/">Início</a>
+      </li>
+      <li class="left-li">
+          <a href="/products">Produtos</a>
+      </li>
+      <li class="left-li">
+          <a href="/orders">Pedidos</a>
+      </li>
+      <li class="left-li">
+          <a href="/about">Sobre</a>
+       </li>
+       </ul>
+    </div>
+
+    <div class="nav-right" role="navigation">
+      <a href="/auth">Bem vindo, {% block user %}Anônimo!{% endblock %}</a>
+      <a href="/products" title="Search">Buscar</a>
+    </div>
+  </nav>
+</header>
+
+
