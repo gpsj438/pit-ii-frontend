@@ -8,21 +8,7 @@ Login
 {% endblock %}
 
 {% block mainheader %}
-<header class="authheader">
-  <div class="logo">
-    <img id="logo-svg" src="/static/assets/logo.svg" alt="logo monerica">
-    <div>
-     Monerica Coffee 
-    <div class="motto"> Privacidade e código livre </div>
-    </div>
-  </div>
-
-  <nav class="authnav">
-    <ul class="right-li">
-      <li class="right-li"><a href="/">Início</a></li>
-    </ul>
-  </nav>
-</header>
+{% include "sections/auth-header.html" %}
 {% endblock %}
 
 {% block content %}
@@ -35,7 +21,7 @@ Login
   <input class="submit-btn" type="submit" value="Enviar">
 </form>
 <a href="/reset">Esqueceu sua senha?</a>
-<a class="signup" href="/singup">Gerar um usuário</a>
+<a class="signup" href="/signup">Gerar um usuário</a>
 {% endblock %}
 {% block news %}
 {% endblock %}
