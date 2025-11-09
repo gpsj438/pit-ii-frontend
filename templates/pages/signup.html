@@ -4,7 +4,7 @@
 {% endblock %}
 
 {% block title %}
-Login
+Registro
 {% endblock %}
 
 {% block mainheader %}
@@ -12,6 +12,17 @@ Login
 {% endblock %}
 
 {% block content %}
+
+<main class="signupbox">
+  <h1>Criação de usuário:</h1>
+  <p class="fbitem">Seu UID: {{ request.uid }}</p>
+  <form class="singupform fbitem" action="/api/signup" method="post">
+  <label for="password">Por favor digite sua senha:</label><br>
+  <input type="password" id="password" name="password">
+  <input type="text" id="uid" class="hidden" value="{{ request.uid }}" name="uid">
+  <input class="submit-btn" type="submit" value="Enviar">
+</form>
+
 {% endblock %}
 {% block news %}
 {% endblock %}

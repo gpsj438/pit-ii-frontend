@@ -1,0 +1,10 @@
+.hidden {
+  display: none;
+}
+
+.signupbox {
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}

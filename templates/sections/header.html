@@ -27,7 +27,7 @@
     </div>
 
     <div class="nav-right" role="navigation">
-      <a href="/auth">Bem vindo, {%if user %} {{ user.name }} {% else %} Anônimo!{% endif %}</a>
+      <a href="/auth">Bem vindo, {%if request.uid %} {{ request.uid }}</a> <a href="/logout">Deslogar</a> {% else %} Anônimo!{% endif %}</a>
       <a href="/products" title="Search">Buscar</a>
     </div>
   </nav>
