@@ -1,0 +1,12 @@
+.product-listing {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  column-gap: 20px;
+  margin: 0 10px 0 10px;
+}
+
+.product-image {
+  height: 180px;
+  width: 100%;
+  object-fit: cover;
+}

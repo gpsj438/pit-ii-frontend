@@ -1,0 +1,16 @@
+{% extends 'stub.html' %}
+{% block extraheader %}
+<link rel="stylesheet" href="/static/products.css">
+{% endblock %}
+{% block content %}
+<main class="product-listing">
+{% for item in request.renderdata %}
+<div class="product">
+  <p>{{ item.get('name') }}</p>
+  <a href="/buy/{{ item.get('id')}}"><img class="product-image" src="{{ item.get('path') }}" alt="foto de um {{ item.get('name') }}"></a>
+  <p> Preço em BRL: {{ item.get('price')}}</p>
+</div>
+{% endfor %}
+{% block news %}
+{% endblock %}
+{% endblock %}
