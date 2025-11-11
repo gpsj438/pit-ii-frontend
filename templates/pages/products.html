@@ -2,6 +2,9 @@
 {% block extraheader %}
 <link rel="stylesheet" href="/static/products.css">
 {% endblock %}
+{% block title %}
+Produtos
+{% endblock %}
 {% block content %}
 <main class="product-listing">
 {% for item in request.renderdata %}
