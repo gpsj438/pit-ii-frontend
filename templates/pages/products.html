@@ -11,9 +11,20 @@ Produtos
 <div class="product">
   <p>{{ item.get('name') }}</p>
   <a href="/buy/{{ item.get('id')}}"><img class="product-image" src="{{ item.get('path') }}" alt="foto de um {{ item.get('name') }}"></a>
-  <p> Preço em BRL: {{ item.get('price')}}</p>
+  {# essa será a uid escolhida para ser o usuário "administrador". 0 é muito óbvio. Security through obscurity! #}
+ <p> Preço em BRL: {{ item.get('price')}}</p>
 </div>
 {% endfor %}
+{% if request.uid == "557370" %}
+<div class="edit-product">
+  <form class="edit-form" action="/edit/" method="post">
+  <label for="produtid">ID do produto a ser editado:</label>
+  <input type="text" id="productid" placeholder="5" name="productid"><br>
+  <label for="produtid">Novo preço:</label>
+  <input type="number" id="productnewprice" placeholder="5" name="productnewprice"><br>
+  <input class="submit-btn" type="submit" value="Enviar">
+</div>
+{% endif %}
 {% block news %}
 {% endblock %}
 {% endblock %}
