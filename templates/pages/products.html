@@ -10,7 +10,7 @@ Produtos
 {% for item in request.renderdata %}
 <div class="product">
   <p>{{ item.get('name') }}</p>
-  <a href="/buy/{{ item.get('id')}}"><img class="product-image" src="{{ item.get('path') }}" alt="foto de um {{ item.get('name') }}"></a>
+  <a {% if request.uid %} href="/buy/{{ item.get('id')}}" {% else %} href="/auth" {% endif %} ><img class="product-image" src="{{ item.get('path') }}" alt="foto de um {{ item.get('name') }}"></a>
   {# essa será a uid escolhida para ser o usuário "administrador". 0 é muito óbvio. Security through obscurity! #}
  <p> Preço em BRL: {{ item.get('price')}}</p>
 </div>
